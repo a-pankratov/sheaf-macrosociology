@@ -1,0 +1,37 @@
+{
+  "title": "Sheaf Macrosociology: High-Level Emergent Onto-Complexes and the Non-Forceful Mechanics of Institutional Control",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-05",
+  "creators": [
+    {
+      "name": "Pankratov, Anatoly",
+      "affiliation": "Independent Researcher, Moscow, Russia",
+      "orcid": "0009-0001-2072-1599"
+    }
+  ],
+  "description": "This repository contains the bilingual (English and Russian) LaTeX sources, compiled PDFs, and unified terminological glossary for the third paper in the trilogy on Carrier-Free Onto-Information (OI). Social institutions (law, money, state apparatuses) are formalised as High-Level Emergent Onto-Complexes (HL-EOCs) that compress pairwise communicative complexity, with institutional legitimacy defined via vanishing Čech cohomology (Ȟ¹ = 0) and institutional governance modelled as non-forceful topological gauge control along trajectories of least action.",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Čech cohomology",
+    "social ontology",
+    "macrosociology",
+    "institutional legitimacy",
+    "non-forceful causation",
+    "High-Level Emergent Onto-Complex",
+    "ontic structural realism",
+    "carrier-free onto-information",
+    "Principle of Least Action",
+    "Synchronous Onto-Initiation",
+    "quantum indistinguishability",
+    "qualia",
+    "Landauer's principle",
+    "sheaf theory",
+    "contextuality",
+    "Kolmogorov complexity",
+    "mental causation"
+  ],
+  "language": "eng",
+  "notes": "Includes bilingual LaTeX sources and compiled PDFs (English and Russian) as well as an English-Russian terminological glossary."
+}
