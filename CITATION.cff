@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the following preprint:"
+title: "The Phenomenal Interface as an Algorithmic Macrocode: Resolving the Hard Problem of Consciousness and Mental Causation under Landauer's Limit"
+version: 1.0.0
+date-released: 2026-12-03
+doi: "10.5281/zenodo.24807938"
+url: "https://github.com"
+license: CC-BY-4.0
+authors:
+  - family-names: "Pankratov"
+    given-names: "Anatoly"
+    affiliation: "Independent Researcher, Moscow, Russia"
+preferred-citation:
+  type: generic
+  title: "The Phenomenal Interface as an Algorithmic Macrocode: Resolving the Hard Problem of Consciousness and Mental Causation under Landauer's Limit"
+  authors:
+    - family-names: "Pankratov"
+      given-names: "Anatoly"
+  year: 2026
+  month: 12
+  date-released: 2026-12-03
+  version: "v1.0.0"
+  publisher:
+    name: "Zenodo"
+  doi: "10.5281/zenodo.24807938"
+  url: "https://doi.org"
+  notes: "Preprint"
