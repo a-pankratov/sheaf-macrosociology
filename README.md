@@ -24,10 +24,10 @@ This repository contains the bilingual (English and Russian) manuscript sources,
    DOI: [https://doi.org/10.5281/zenodo.24793964](https://doi.org/10.5281/zenodo.24793964)
 2. **Part II (Philosophy of Mind / Философия сознания):**  
    *The Phenomenal Interface as an Algorithmic Macrocode: Resolving the Hard Problem of Consciousness and Mental Causation under Landauer’s Limit* (2026)  
-   DOI: [https://doi.org/10.5281/zenodo.24807938](https://doi.org/10.5281/zenodo.24807938)
+   DOI: [https://doi.org/10.5281/zenodo.24807937](https://doi.org/10.5281/zenodo.24807937)
 3. **Part III (Social Ontology / Социальная онтология — Current Repository / Текущий репозиторий):**  
    *Sheaf Macrosociology: High-Level Emergent Onto-Complexes and the Non-Forceful Mechanics of Institutional Control* (2026)
-
+    DOI: [https://doi.org/10.5281/zenodo.24849504](https://doi.org/10.5281/zenodo.24849504)
 ---
 
 ## Repository Contents / Содержимое репозитория
