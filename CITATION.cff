@@ -3,7 +3,7 @@ message: "If you use this work, please cite the following preprint:"
 title: "sheaf-macrosociology"
 version: 1.0.0
 date-released: 2026-12-05
-doi: "10.5281/zenodo.24807938"
+doi: "10.5281/zenodo.24849504"
 url: "https://github.com"
 license: CC-BY-4.0
 authors:
@@ -22,6 +22,6 @@ preferred-citation:
   version: "v1.0.0"
   publisher:
     name: "Zenodo"
-  doi: "10.5281/zenodo.24807938"
+  doi: "10.5281/zenodo.24849504"
   url: "https://doi.org"
   notes: "Preprint"
